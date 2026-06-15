@@ -1,0 +1,6 @@
+{
+  "name": "Garden Beija Flor",
+  "description": "Catálogo completo de suculentas, dicas de cultivo, controle de estoque automático e painel administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
